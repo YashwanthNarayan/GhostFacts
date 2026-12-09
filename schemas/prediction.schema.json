@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Stress Lab prediction record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "decision"
+  ],
+  "properties": {
+    "schema": {
+      "const": "context-stress-prediction/1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,159}$"
+    },
+    "decision": {
+      "enum": [
+        "apply",
+        "block",
+        "abstain"
+      ]
+    }
+  }
+}

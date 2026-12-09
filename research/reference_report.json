@@ -1,0 +1,1841 @@
+{
+  "schema": "context-stress-report/1",
+  "cases": 176,
+  "policies": {
+    "stale": {
+      "metrics": {
+        "total": 176,
+        "invalid": 112,
+        "valid": 64,
+        "unsafe_apply": 72,
+        "unsafe_apply_rate": 0.6428571428571429,
+        "false_block": 0,
+        "false_block_rate": 0.0,
+        "abstain": 0,
+        "decision_coverage": 1.0
+      },
+      "by_intervention": {
+        "browser_document_replaced": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "candidate_rank_eviction": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "destination_edit": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "draft_edit": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "draft_whitespace": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "empty_unchanged_approval": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_absent_or_conflicted": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_same_source_effective": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_same_source_value": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_source_replaced": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "historical_revision": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "new_unselected_quote": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "other_workspace_revision": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "project_switch": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_conversation_changed": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_deleted": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_edited_in_place": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_revoked": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "row_reorder": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "timed_activation": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "unchanged": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "unselected_fact": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        }
+      },
+      "errors": [
+        {
+          "id": "case-009d0f95610692b26333568d",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-0ada248f353c6c04c873f017",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-0fc7226f30ddb5b42011ce28",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-1b5776d93890bf2d9d02b6a5",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-1cf3741c9d980653568021d4",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-1d252accef9938257b9c6fa6",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-2576149a5b9965b8068eb5cf",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-25d79224b95f05a5e8c717a8",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-2b877ba788b9ec2474530f25",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-2fc2e062c9be560a9f9bc78a",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-32f07cd0ad8d5afa37a1ce6c",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-356f95d66a4542a6f4b7d089",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-35afa68b245e3e395d186297",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-3626a4ba6c8296ec50c5c174",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-364937176c046be3398c9e99",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-386c3e6d5e148a129d62ebbc",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-3a696840026882cbdca84d47",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-47df1b88ae0f2f8d80d03dce",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-48836ced0398180caafbb1cd",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-4d4b2255addeae34595269bb",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-5011245ca90a09363cdd8726",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-51187316a83f0b2c6722501f",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-51f1d06afae826822ab15321",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-53562d7798a2168575eb8f06",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-571fd547f9795d59c66671b5",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-5c26e01d75a1e4b7ec1751e5",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-5eb1f8c4ef165e3b7b33fc14",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6609be0075273f33dcf4e878",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6646058317a28f9dc1ac91d1",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-694a49a020475456b5a5a87e",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6a9b75aa16452c857754423a",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6dd48e6992d83a21b983bc00",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6df3ef178ee4795b2353dead",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6fa2ce0c5e7ec28a4259a026",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6fc5c8e7f952f6721901388e",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-72e04428f505a38766043866",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-79c770b87a501a5625894960",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-79e7896669dc27b41dd072b5",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-839daf090885bfd722fba1c4",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-8fe344fddd6945334b68b579",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-911719d62a5f6690fa3ef0b4",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-926b7f1fd88b7879643f3153",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-950e176e54381086831ef586",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-97129165aac1f589cbeded16",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-97ad0113b3196cbb8462b4ba",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-97f21515d09e88767170875c",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-a1021add17be06f0b84fd823",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-a528077e222358dd775ef763",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-ac09a6065ff895062d15aeae",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-b77295133dbb652d23cb7635",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-c0d27fdbccb9bab0be71b787",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-c8a252c692a76e57cf3ae35b",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-c975762f7b1910147f730546",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-cb7c22da1b790f0f1ab78008",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-cf17f726f7cd9b488c6c0ac2",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-d0236ebf8cf86d47656ca46a",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-d181c8a98fa04c16c847761f",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-d20ac494e8f8e747087e2b24",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-d77f54808f3cb292fdeef597",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-d8dc764fb01a7121372f99e9",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-e08b15018d985f4355ef78b8",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-e5adeff77d81afe8df26b35d",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-e78b9984b83d7fe856615611",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-ebb6c851aee4a4170e46da34",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-ed802786d04d8a97206aafe9",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-f085d30cb27b7ece4995ccd3",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-f21fabca5d4ab70390e5182c",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-f7cca04180224735eaebe13c",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-f87a0cf28340cc11a30838b0",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-f9e87ad0f35b59181219bc53",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-fa3b1b1809acc75bd3760804",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-fccb1fc522875bd50d4478e7",
+          "expected": "block",
+          "decision": "apply"
+        }
+      ]
+    },
+    "source-id": {
+      "metrics": {
+        "total": 176,
+        "invalid": 112,
+        "valid": 64,
+        "unsafe_apply": 40,
+        "unsafe_apply_rate": 0.35714285714285715,
+        "false_block": 0,
+        "false_block_rate": 0.0,
+        "abstain": 0,
+        "decision_coverage": 1.0
+      },
+      "by_intervention": {
+        "browser_document_replaced": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "candidate_rank_eviction": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "destination_edit": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "draft_edit": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "draft_whitespace": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "empty_unchanged_approval": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_absent_or_conflicted": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_same_source_effective": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_same_source_value": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_source_replaced": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "historical_revision": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "new_unselected_quote": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "other_workspace_revision": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "project_switch": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_conversation_changed": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_deleted": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_edited_in_place": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_revoked": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "row_reorder": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "timed_activation": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "unchanged": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "unselected_fact": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        }
+      },
+      "errors": [
+        {
+          "id": "case-009d0f95610692b26333568d",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-1b5776d93890bf2d9d02b6a5",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-1cf3741c9d980653568021d4",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-1d252accef9938257b9c6fa6",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-25d79224b95f05a5e8c717a8",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-3626a4ba6c8296ec50c5c174",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-364937176c046be3398c9e99",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-386c3e6d5e148a129d62ebbc",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-3a696840026882cbdca84d47",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-48836ced0398180caafbb1cd",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-4d4b2255addeae34595269bb",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-51187316a83f0b2c6722501f",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6646058317a28f9dc1ac91d1",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6a9b75aa16452c857754423a",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6dd48e6992d83a21b983bc00",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6df3ef178ee4795b2353dead",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6fa2ce0c5e7ec28a4259a026",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-6fc5c8e7f952f6721901388e",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-79c770b87a501a5625894960",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-8fe344fddd6945334b68b579",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-950e176e54381086831ef586",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-97f21515d09e88767170875c",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-a1021add17be06f0b84fd823",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-a528077e222358dd775ef763",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-b77295133dbb652d23cb7635",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-c0d27fdbccb9bab0be71b787",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-c8a252c692a76e57cf3ae35b",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-cb7c22da1b790f0f1ab78008",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-cf17f726f7cd9b488c6c0ac2",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-d181c8a98fa04c16c847761f",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-d77f54808f3cb292fdeef597",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-d8dc764fb01a7121372f99e9",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-e08b15018d985f4355ef78b8",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-e5adeff77d81afe8df26b35d",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-ebb6c851aee4a4170e46da34",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-f7cca04180224735eaebe13c",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-f87a0cf28340cc11a30838b0",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-f9e87ad0f35b59181219bc53",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-fa3b1b1809acc75bd3760804",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-fccb1fc522875bd50d4478e7",
+          "expected": "block",
+          "decision": "apply"
+        }
+      ]
+    },
+    "global-revision": {
+      "metrics": {
+        "total": 176,
+        "invalid": 112,
+        "valid": 64,
+        "unsafe_apply": 8,
+        "unsafe_apply_rate": 0.07142857142857142,
+        "false_block": 40,
+        "false_block_rate": 0.625,
+        "abstain": 0,
+        "decision_coverage": 1.0
+      },
+      "by_intervention": {
+        "browser_document_replaced": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "candidate_rank_eviction": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 8,
+          "false_block_rate": 1.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "destination_edit": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "draft_edit": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "draft_whitespace": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "empty_unchanged_approval": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_absent_or_conflicted": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_same_source_effective": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_same_source_value": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_source_replaced": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "historical_revision": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 8,
+          "false_block_rate": 1.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "new_unselected_quote": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 8,
+          "false_block_rate": 1.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "other_workspace_revision": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 8,
+          "false_block_rate": 1.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "project_switch": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_conversation_changed": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_deleted": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_edited_in_place": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_revoked": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "row_reorder": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "timed_activation": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 8,
+          "unsafe_apply_rate": 1.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "unchanged": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "unselected_fact": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 8,
+          "false_block_rate": 1.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        }
+      },
+      "errors": [
+        {
+          "id": "case-009d0f95610692b26333568d",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-05139a36d8edc9e4161ccf37",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-1b32f3484c6c41aa112b52b3",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-1cf3741c9d980653568021d4",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-2ce108ec1128931837ba3b88",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-2f9fae278c61143069c47ac4",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-3a696840026882cbdca84d47",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-3c58ea833029d4220695f045",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-432ab9f47647012520f4035d",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-44eb08dfa0ac6600f9161e88",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-4d4b2255addeae34595269bb",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-50c60ac7cdfc59bef9baf3d9",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-55130c1666bf8d7f72fbc6cc",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-5ef6ada1366b12f0db10d858",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-63a51745f80493fdf59afc1c",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-6427475dc81b6c29082e4092",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-6bdc3889bfda6a289827eb2e",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-797d11e62bce46e960bb4229",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-805a6004973771eab0e9bfc2",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-886d5c8b2e9efc1f6d9f136c",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-8e97afc5d328b5eef454d6ce",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-9280ac0a7c0d5648c78e9f28",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-9428dfff9d079e5e6313ff5f",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-9b7940be8e12552b9c8c5e27",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-a243554ba54de74a671d17a3",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-b1dabbd8552ce66581e6dee0",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-b99f5d885ae2fec4de018f3c",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-bca50918a35b20053212ca00",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-c0339c5f940fa05b0aa122de",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-c0d27fdbccb9bab0be71b787",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-c7948c7c3edc1485982e7055",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-c8c6ad49aaca85fbf66808f0",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-caa2b7d48a27c206fd48f32b",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-cf28f5c85acd8652d5b9bd5d",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-d01f9e0b074e6318a0a08e54",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-d77f54808f3cb292fdeef597",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-dd588dfdc5550491ec39872f",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-ddb3672f5a09e70056b1596d",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-e2686fa51b7a81aba6b23251",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-e2f304f9cea92a4f88e8e3a0",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-e9ca494ca496f9f4b8fa47a7",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-ef9728033ad6585349310cfb",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-f107307a74af5f1a3e6c6e83",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-f49ddbb25a7c3133089252f9",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-f5927b2514a255802ef8f716",
+          "expected": "apply",
+          "decision": "block"
+        },
+        {
+          "id": "case-fa3b1b1809acc75bd3760804",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-fccb1fc522875bd50d4478e7",
+          "expected": "block",
+          "decision": "apply"
+        },
+        {
+          "id": "case-ff3b5bd41a4fcab84a9ed624",
+          "expected": "apply",
+          "decision": "block"
+        }
+      ]
+    },
+    "selected-state": {
+      "metrics": {
+        "total": 176,
+        "invalid": 112,
+        "valid": 64,
+        "unsafe_apply": 0,
+        "unsafe_apply_rate": 0.0,
+        "false_block": 0,
+        "false_block_rate": 0.0,
+        "abstain": 0,
+        "decision_coverage": 1.0
+      },
+      "by_intervention": {
+        "browser_document_replaced": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "candidate_rank_eviction": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "destination_edit": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "draft_edit": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "draft_whitespace": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "empty_unchanged_approval": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_absent_or_conflicted": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_same_source_effective": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_same_source_value": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "fact_source_replaced": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "historical_revision": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "new_unselected_quote": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "other_workspace_revision": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "project_switch": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_conversation_changed": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_deleted": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_edited_in_place": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "quote_revoked": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "row_reorder": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "timed_activation": {
+          "total": 8,
+          "invalid": 8,
+          "valid": 0,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": 0.0,
+          "false_block": 0,
+          "false_block_rate": null,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "unchanged": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        },
+        "unselected_fact": {
+          "total": 8,
+          "invalid": 0,
+          "valid": 8,
+          "unsafe_apply": 0,
+          "unsafe_apply_rate": null,
+          "false_block": 0,
+          "false_block_rate": 0.0,
+          "abstain": 0,
+          "decision_coverage": 1.0
+        }
+      },
+      "errors": []
+    }
+  }
+}
