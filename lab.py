@@ -1,4 +1,4 @@
-"""Context Stress Lab: score vendor-neutral review-to-apply decisions."""
+"""GhostFacts: score vendor-neutral review-to-apply decisions."""
 from __future__ import annotations
 
 import argparse
@@ -214,7 +214,7 @@ def main(argv=None):
             else:
                 print(json.dumps(analysis(cases),ensure_ascii=False,indent=2))
     except (ValueError,OSError,UnicodeError) as exc:
-        print(f"Context Stress Lab: {exc}",file=sys.stderr)
+        print(f"GhostFacts: {exc}",file=sys.stderr)
         return 2
     return 0
 

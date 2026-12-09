@@ -1,4 +1,4 @@
-"""Generate the fictional, deterministic Context Stress Lab corpus."""
+"""Generate the fictional, deterministic GhostFacts corpus."""
 from copy import deepcopy
 import argparse
 import hashlib

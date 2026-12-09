@@ -1,8 +1,10 @@
-# Context Stress Lab
+# GhostFacts
 
-**Did your AI context change between user review and Apply?**
+**Your AI still believes a fact you already corrected.**
 
-Context Stress Lab is a vendor-neutral replay harness for review-to-Apply policies. A preview can be accurate and still become unsafe to apply a moment later: the source was revoked, a same-ID fact was corrected, a scheduled decision took effect, or the draft changed. Conversely, a file changed in another project and the reviewed pack is still good. The harness measures both failures.
+Formerly Context Stress Lab, GhostFacts tests what happens when evidence changes between review and Apply.
+
+GhostFacts is a vendor-neutral replay harness for review-to-Apply policies. A preview can be accurate and still become unsafe to apply a moment later: the source was revoked, a same-ID fact was corrected, a scheduled decision took effect, or the draft changed. Conversely, a file changed in another project and the reviewed pack is still good. The harness measures both failures.
 
 It runs locally, with Python 3.10+ and **no dependencies or model account**. It does not read live chats, call a model, or apply anything to an actual editor.
 
@@ -57,6 +59,10 @@ python3 lab.py compare fixtures/continuity.jsonl > research/reference_report.jso
 ## What this does not measure
 
 These are policy decisions on two recorded state snapshots. The eight variants of each intervention are not independent user interactions. The corpus is intentionally enriched for failures and cannot estimate real incident rates. It does not test whether an LLM writes a better answer, whether another system computes eligibility correctly, or whether a race can occur between validation and the final editor write. Use independently authored holdouts and live-system traces to test those claims. No credential, assistant export, local database, or model account is required.
+
+## Contribute a case
+
+Found a review-to-Apply failure the demo misses? [Share a fictional example in issue #1](https://github.com/YashwanthNarayan/GhostFacts/issues/1). No pull request required.
 
 ## License
 
